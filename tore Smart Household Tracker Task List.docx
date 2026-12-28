@@ -1,0 +1,112 @@
+[1mdiff --git a/Smart Household Tracker Task List.docx b/Smart Household Tracker Task List.docx[m
+[1mindex 31b58a1..011c7d8 100644[m
+[1m--- a/Smart Household Tracker Task List.docx[m	
+[1m+++ b/Smart Household Tracker Task List.docx[m	
+[36m@@ -1,2 +1,104 @@[m
+[31m-Smart Household Tracker: Task ListWorking pace: 2 hours a day[m
+[31m-How to use this list: work top to bottom, finish one phase before starting the next, and tick each task when it is done. New ideas go to the Parking Lot at the end, not into the current phase.Phase 0: Setup (Week 1)    oo ☐ Install Python and check it runs from the terminal    oo ☐ Install VS Code and the Python extension    oo ☐ Install Git and set your name and email    oo ☐ Create a free GitHub account    oo ☐ Create the project folder D:\SHT for both code and documents (save the proposal and this task list there as PDF or Word), and a GitHub repository for it    oo ☐ Make a virtual environment and install Django    oo ☐ Run your first Django page ("Hello") in the browser    oo ☐ Make your first Git commit and push it to GitHub    oo ☐ Collect 15 to 20 bills and product photos from your phone into one test folder, from different shopsPhase 1: Python and Django Basics (Weeks 1 to 4)    oo ☐ Learn variables, lists, dictionaries, loops and functions    oo ☐ Learn working with dates (the datetime module), since reminders depend on it    oo ☐ Learn how Django URLs, views and HTML templates work    oo ☐ Build a small practice page that takes a form input and shows it back    oo ☐ Learn Django models and migrations with SQLite (create, read, update, delete) and try the built-in admin panel    oo ☐ Learn the basics of Git: commit, push, branchPhase 2: Bill Scanning (Weeks 5 to 8)    oo ☐ Install Tesseract and read text from one bill image using Python    oo ☐ Try it on all test bills and note which ones read well and which do not    oo ☐ Put the OCR code in one separate function (image in, text out), so it can be swapped for Google Vision later    oo ☐ Write code to find the shop name, date, items and prices in the text    oo ☐ Create database tables for purchases and items    oo ☐ Build the upload page for a bill photo or screenshot    oo ☐ Build the review screen where you can correct item names, prices and dates before saving    oo ☐ Save the confirmed bill to the database    oo ☐ Test again with all your bills and fix the common mistakesPhase 3: Manual Entry and Purchase History (Weeks 9 to 10)    oo ☐ Build a simple form to add a purchase without a bill    oo ☐ Build a page that lists all purchases, newest first    oo ☐ Add edit and delete for any purchase    oo ☐ Add search by item name    oo ☐ Start using the app for real purchases every dayPhase 4: Restock Reminders (Weeks 11 to 12)    oo ☐ Group purchases by item (for example all jaggery purchases together)    oo ☐ Calculate the average gap in days between purchases of each item    oo ☐ Predict the next purchase date from the last purchase plus the average gap    oo ☐ Build the "to buy soon" page showing items due in the next few days    oo ☐ Let the user choose how many days before the date to be reminded    oo ☐ Handle items with only one purchase (no gap yet) with a manual repeat periodPhase 5: Categories and Monthly Report (Weeks 13 to 14)    oo ☐ Add categories: grocery, clothing, cosmetics, baby care, medical    oo ☐ Assign a category to each item, with the option to correct it    oo ☐ Add a simple rule so common items get a category automatically    oo ☐ Build the monthly report: total per category and overall total    oo ☐ Add a pie or bar chart for the month    oo ☐ Add a comparison with the previous month    oo ☐ Add a separate medical expense total for the yearPhase 6: Product Scan with Expiry Reminders (Weeks 15 to 17)    oo ☐ Collect 15 to 20 photos of medicines and packaged products    oo ☐ Read the text from these photos with OCR    oo ☐ Find the expiry date near words like EXP, Use before and Best before    oo ☐ Handle different date formats, such as 12/26 and DEC 2026    oo ☐ Read the company name from the pack    oo ☐ Build the confirmation screen where you check and correct the date    oo ☐ Save the product with its expiry date    oo ☐ Build the "expiring soon" page    oo ☐ Let the user set the reminder period (for example 2 or 5 days before)Phase 7: WhatsApp Reminders (Weeks 18 to 19)    oo ☐ Create a Meta developer account and a WhatsApp Business account    oo ☐ Send one test message from Python    oo ☐ Create and get approval for the message templates (restock, expiry, budget)    oo ☐ Add a settings page to save more than one phone number    oo ☐ For each number, choose which alerts it receives    oo ☐ Add a scheduler that checks daily and sends the due reminders    oo ☐ Test with two phone numbersPhase 8: Budget Planning (Weeks 20 to 21)    oo ☐ Calculate the average monthly spend per category from past months    oo ☐ Let the user set a monthly budget per category    oo ☐ Show how much of each budget is used and how much is left    oo ☐ Show the next month forecast, including items expected to run out    oo ☐ Send a WhatsApp alert when a category is close to its budgetPhase 9: Online Orders (Weeks 22 to 23)    oo ☐ Download your Amazon order history report and look at its format    oo ☐ Write an import for that report    oo ☐ Read order and return confirmation emails (for example through Gmail)    oo ☐ Add the imported orders to the purchase history    oo ☐ Remove or mark an order when it is returned    oo ☐ Do the same for Flipkart ordersPhase 10: Testing and Going Live (Weeks 24 to 25)    oo ☐ Test every feature with real data and note the bugs    oo ☐ Fix the bugs and tidy the pages for phone screens    oo ☐ Turn on Django's built-in login so only your family can see the data    oo ☐ Move the database from SQLite to PostgreSQL and back it up    oo ☐ Deploy to Render or PythonAnywhere    oo ☐ Open the live link on your phone and desktop and test again    oo ☐ Write a short README for the project on GitHubPhase 11: Interview Preparation (alongside Phase 10)    oo ☐ Review the project proposal document    oo ☐ Prepare a 2-minute explanation of the problem, the solution and your role    oo ☐ Prepare to explain the phases, how you used Git, and how you handled risks    oo ☐ Take screenshots of the working app for your presentationParking Lot (ideas for later)   oo Shared family shopping list   oo Baby care alerts for diapers and formula   oo Price tracker showing how prices change   oo Switch Tesseract to Google Vision if accuracy is not enough   oo Vaccination date remindersWeekly Habit    oo ☐ Every weekend, commit your work to GitHub    oo ☐ Every weekend, tick off finished tasks and check you are still on the plan[m
+\ No newline at end of file[m
+[32m+[m[32mSmart Household Tracker: Task List[m
+[32m+[m[32mWorking pace: 2 hours a day[m
+[32m+[m[32mHow to use this list: work top to bottom, finish one phase before starting the next, and tick each task when it is done. New ideas go to the Parking Lot at the end, not into the current phase.[m
+[32m+[m[32mPhase 0: Setup (Week 1)1[m
+[32m+[m[32m    oo ☐ Install Python and check it runs from the terminal[m
+[32m+[m[32m    oo ☐ Install VS Code and the Python extension[m
+[32m+[m[32m    oo ☐ Install Git and set your name and email[m
+[32m+[m[32m    oo ☐ Create a free GitHub account[m
+[32m+[m[32m    oo ☐ Create the project folder D:\SHT for both code and documents (save the proposal and this task list there as PDF or Word), and a GitHub repository for it[m
+[32m+[m[32m    oo ☐ Make a virtual environment and install Django[m
+[32m+[m[32m    oo ☐ Run your first Django page ("Hello") in the browser[m
+[32m+[m[32m    oo ☐ Make your first Git commit and push it to GitHub[m
+[32m+[m[32m    oo ☐ Collect 15 to 20 bills and product photos from your phone into one test folder, from different shops[m
+[32m+[m[32mPhase 1: Python and Django Basics (Weeks 1 to 4)[m
+[32m+[m[32m    oo ☐ Learn variables, lists, dictionaries, loops and functions[m
+[32m+[m[32m    oo ☐ Learn working with dates (the datetime module), since reminders depend on it[m
+[32m+[m[32m    oo ☐ Learn how Django URLs, views and HTML templates work[m
+[32m+[m[32m    oo ☐ Build a small practice page that takes a form input and shows it back[m
+[32m+[m[32m    oo ☐ Learn Django models and migrations with SQLite (create, read, update, delete) and try the built-in admin panel[m
+[32m+[m[32m    oo ☐ Learn the basics of Git: commit, push, branch[m
+[32m+[m[32mPhase 2: Bill Scanning (Weeks 5 to 8)[m
+[32m+[m[32m    oo ☐ Install Tesseract and read text from one bill image using Python[m
+[32m+[m[32m    oo ☐ Try it on all test bills and note which ones read well and which do not[m
+[32m+[m[32m    oo ☐ Put the OCR code in one separate function (image in, text out), so it can be swapped for Google Vision later[m
+[32m+[m[32m    oo ☐ Write code to find the shop name, date, items and prices in the text[m
+[32m+[m[32m    oo ☐ Create database tables for purchases and items[m
+[32m+[m[32m    oo ☐ Build the upload page for a bill photo or screenshot[m
+[32m+[m[32m    oo ☐ Build the review screen where you can correct item names, prices and dates before saving[m
+[32m+[m[32m    oo ☐ Save the confirmed bill to the database[m
+[32m+[m[32m    oo ☐ Test again with all your bills and fix the common mistakes[m
+[32m+[m[32mPhase 3: Manual Entry and Purchase History (Weeks 9 to 10)[m
+[32m+[m[32m    oo ☐ Build a simple form to add a purchase without a bill[m
+[32m+[m[32m    oo ☐ Build a page that lists all purchases, newest first[m
+[32m+[m[32m    oo ☐ Add edit and delete for any purchase[m
+[32m+[m[32m    oo ☐ Add search by item name[m
+[32m+[m[32m    oo ☐ Start using the app for real purchases every day[m
+[32m+[m[32mPhase 4: Restock Reminders (Weeks 11 to 12)[m
+[32m+[m[32m    oo ☐ Group purchases by item (for example all jaggery purchases together)[m
+[32m+[m[32m    oo ☐ Calculate the average gap in days between purchases of each item[m
+[32m+[m[32m    oo ☐ Predict the next purchase date from the last purchase plus the average gap[m
+[32m+[m[32m    oo ☐ Build the "to buy soon" page showing items due in the next few days[m
+[32m+[m[32m    oo ☐ Let the user choose how many days before the date to be reminded[m
+[32m+[m[32m    oo ☐ Handle items with only one purchase (no gap yet) with a manual repeat period[m
+[32m+[m[32mPhase 5: Categories and Monthly Report (Weeks 13 to 14)[m
+[32m+[m[32m    oo ☐ Add categories: grocery, clothing, cosmetics, baby care, medical[m
+[32m+[m[32m    oo ☐ Assign a category to each item, with the option to correct it[m
+[32m+[m[32m    oo ☐ Add a simple rule so common items get a category automatically[m
+[32m+[m[32m    oo ☐ Build the monthly report: total per category and overall total[m
+[32m+[m[32m    oo ☐ Add a pie or bar chart for the month[m
+[32m+[m[32m    oo ☐ Add a comparison with the previous month[m
+[32m+[m[32m    oo ☐ Add a separate medical expense total for the year[m
+[32m+[m[32mPhase 6: Product Scan with Expiry Reminders (Weeks 15 to 17)[m
+[32m+[m[32m    oo ☐ Collect 15 to 20 photos of medicines and packaged products[m
+[32m+[m[32m    oo ☐ Read the text from these photos with OCR[m
+[32m+[m[32m    oo ☐ Find the expiry date near words like EXP, Use before and Best before[m
+[32m+[m[32m    oo ☐ Handle different date formats, such as 12/26 and DEC 2026[m
+[32m+[m[32m    oo ☐ Read the company name from the pack[m
+[32m+[m[32m    oo ☐ Build the confirmation screen where you check and correct the date[m
+[32m+[m[32m    oo ☐ Save the product with its expiry date[m
+[32m+[m[32m    oo ☐ Build the "expiring soon" page[m
+[32m+[m[32m    oo ☐ Let the user set the reminder period (for example 2 or 5 days before)[m
+[32m+[m[32mPhase 7: WhatsApp Reminders (Weeks 18 to 19)[m
+[32m+[m[32m    oo ☐ Create a Meta developer account and a WhatsApp Business account[m
+[32m+[m[32m    oo ☐ Send one test message from Python[m
+[32m+[m[32m    oo ☐ Create and get approval for the message templates (restock, expiry, budget)[m
+[32m+[m[32m    oo ☐ Add a settings page to save more than one phone number[m
+[32m+[m[32m    oo ☐ For each number, choose which alerts it receives[m
+[32m+[m[32m    oo ☐ Add a scheduler that checks daily and sends the due reminders[m
+[32m+[m[32m    oo ☐ Test with two phone numbers[m
+[32m+[m[32mPhase 8: Budget Planning (Weeks 20 to 21)[m
+[32m+[m[32m    oo ☐ Calculate the average monthly spend per category from past months[m
+[32m+[m[32m    oo ☐ Let the user set a monthly budget per category[m
+[32m+[m[32m    oo ☐ Show how much of each budget is used and how much is left[m
+[32m+[m[32m    oo ☐ Show the next month forecast, including items expected to run out[m
+[32m+[m[32m    oo ☐ Send a WhatsApp alert when a category is close to its budget[m
+[32m+[m[32mPhase 9: Online Orders (Weeks 22 to 23)[m
+[32m+[m[32m    oo ☐ Download your Amazon order history report and look at its format[m
+[32m+[m[32m    oo ☐ Write an import for that report[m
+[32m+[m[32m    oo ☐ Read order and return confirmation emails (for example through Gmail)[m
+[32m+[m[32m    oo ☐ Add the imported orders to the purchase history[m
+[32m+[m[32m    oo ☐ Remove or mark an order when it is returned[m
+[32m+[m[32m    oo ☐ Do the same for Flipkart orders[m
+[32m+[m[32mPhase 10: Testing and Going Live (Weeks 24 to 25)[m
+[32m+[m[32m    oo ☐ Test every feature with real data and note the bugs[m
+[32m+[m[32m    oo ☐ Fix the bugs and tidy the pages for phone screens[m
+[32m+[m[32m    oo ☐ Turn on Django's built-in login so only your family can see the data[m
+[32m+[m[32m    oo ☐ Move the database from SQLite to PostgreSQL and back it up[m
+[32m+[m[32m    oo ☐ Deploy to Render or PythonAnywhere[m
+[32m+[m[32m    oo ☐ Open the live link on your phone and desktop and test again[m
+[32m+[m[32m    oo ☐ Write a short README for the project on GitHub[m
+[32m+[m[32mPhase 11: Interview Preparation (alongside Phase 10)[m
+[32m+[m[32m    oo ☐ Review the project proposal document[m
+[32m+[m[32m    oo ☐ Prepare a 2-minute explanation of the problem, the solution and your role[m
+[32m+[m[32m    oo ☐ Prepare to explain the phases, how you used Git, and how you handled risks[m
+[32m+[m[32m    oo ☐ Take screenshots of the working app for your presentation[m
+[32m+[m[32mParking Lot (ideas for later)[m
+[32m+[m[32m   oo Shared family shopping list[m
+[32m+[m[32m   oo Baby care alerts for diapers and formula[m
+[32m+[m[32m   oo Price tracker showing how prices change[m
+[32m+[m[32m   oo Switch Tesseract to Google Vision if accuracy is not enough[m
+[32m+[m[32m   oo Vaccination date reminders[m
+[32m+[m[32mWeekly Habit[m
+[32m+[m[32m    oo ☐ Every weekend, commit your work to GitHub[m
+[32m+[m[32m    oo ☐ Every weekend, tick off finished tasks and check you are still on the plan[m
