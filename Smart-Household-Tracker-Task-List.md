@@ -12,8 +12,8 @@ How to use: work top to bottom, finish one phase before starting the next. To ti
 - [x] Create a free GitHub account
 - [x] Create the project folder D:\SHT for both code and documents (save the proposal and this task list there as PDF or Word), and a GitHub repository for it
 - [x] Make a virtual environment and install Django
-- [ ] Run your first Django page ("Hello") in the browser
-- [ ] Make your first Git commit and push it to GitHub
+- [X] Run your first Django page ("Hello") in the browser
+- [X] Make your first Git commit and push it to GitHub
 - [ ] Collect 15 to 20 bills and product photos from your phone into one test folder, from different shops
 
 ## Phase 1: Python and Django Basics (Weeks 1 to 4)
